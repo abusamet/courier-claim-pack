@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
+  <title id="title">Courier Claim Pack report preview</title>
+  <desc id="desc">A fictional ready claim report with score, deadline, claimed amount, and estimate.</desc>
+  <rect width="1000" height="560" rx="24" fill="#071426"/>
+  <rect x="36" y="36" width="928" height="488" rx="18" fill="#0b1f3d" stroke="#355b8f"/>
+  <circle cx="76" cy="76" r="9" fill="#ff6b6b"/><circle cx="108" cy="76" r="9" fill="#f2d57e"/><circle cx="140" cy="76" r="9" fill="#51cf66"/>
+  <text x="180" y="84" font-family="ui-monospace, Menlo, monospace" font-size="19" fill="#c9d8ee">courier-claim-pack check examples/claim.json</text>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="24" fill="#e7eefb">
+    <text x="72" y="150">Courier claim readiness: DEMO-001</text>
+    <text x="72" y="196">Issue: Damaged parcel</text>
+    <text x="72" y="242" fill="#51cf66" font-weight="700">Status: ready | Grade: A | Score: 100.0/100</text>
+    <text x="72" y="288">Deadline: 2026-12-23 (open, 3 days)</text>
+    <text x="72" y="334">Claimed amount: BDT 2,720</text>
+    <text x="72" y="380">Estimate from supplied terms: BDT 1,420</text>
+    <text x="72" y="446" fill="#f2d57e">Evidence manifest: SHA-256 verified locally</text>
+    <text x="72" y="492" fill="#c9d8ee">EN / BN courier + customer drafts ready</text>
+  </g>
+</svg>
