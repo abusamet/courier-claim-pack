@@ -1,0 +1,62 @@
+{
+  "claim_id": "DEMO-001",
+  "courier": "Example Courier",
+  "tracking_id": "DEMO-TRACK-001",
+  "issue_type": "damaged",
+  "product_name": "Fictional ceramic mug set",
+  "booked_date": "2026-12-12",
+  "incident_date": "2026-12-15",
+  "discovered_date": "2026-12-16",
+  "claim_window_days": 7,
+  "declared_value_bdt": 4500,
+  "product_value_bdt": 4800,
+  "repair_cost_bdt": 2600,
+  "delivery_charge_bdt": 120,
+  "compensation_rate_percent": 50,
+  "compensation_cap_bdt": 3000,
+  "include_delivery_charge": true,
+  "fragile": true,
+  "evidence": [
+    {
+      "type": "booking_receipt",
+      "reference": "evidence/booking-receipt.txt"
+    },
+    {
+      "type": "tracking_history",
+      "reference": "evidence/tracking-history.txt"
+    },
+    {
+      "type": "invoice",
+      "reference": "evidence/invoice.txt"
+    },
+    {
+      "type": "declared_value_proof",
+      "reference": "evidence/declared-value.txt"
+    },
+    {
+      "type": "damage_photo",
+      "reference": "evidence/damage-note.txt"
+    },
+    {
+      "type": "packaging_photo",
+      "reference": "evidence/packaging-note.txt"
+    },
+    {
+      "type": "unboxing_video",
+      "reference": "panel:demo-video"
+    },
+    {
+      "type": "packing_photo",
+      "reference": "evidence/packing-note.txt"
+    },
+    {
+      "type": "repair_estimate",
+      "reference": "evidence/repair-estimate.txt"
+    },
+    {
+      "type": "customer_statement",
+      "reference": "evidence/customer-statement.txt"
+    }
+  ],
+  "notes": "Fictional demo data. Replace every value with your own records and merchant terms."
+}
